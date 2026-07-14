@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Anthony 👋
+Computer Scienc student at the Federal University of Viçosa(UFV), Brazil.
 
-<!--
-**AnthonyRodgs/AnthonyRodgs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+- Learning C, C++ and Data Structures
+- Studying Algorithms and Object-Oriented Programming
+- Developing games with SFML
+- Always learning new technologies
 
-Here are some ideas to get you started:
+## Featured Projects
+- Masmorra do Guerreiro(in development)
+- Image Processing
+- Data Structures(coming soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+anthony.rodrigues2006@hotmail.com
