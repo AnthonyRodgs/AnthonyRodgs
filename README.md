@@ -1,5 +1,5 @@
 ## Hi, I'm Anthony 👋
-Computer Scienc student at the Federal University of Viçosa(UFV), Brazil.
+Computer Scienc student at the Federal University of Vicosa(UFV), Brazil.
 
 ## About me
 - Learning C, C++ and Data Structures
